@@ -111,9 +111,9 @@ export default function AppearanceSettings() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4 font-sans">
+    <div className="min-h-screen bg-gray-100 flex items-center justify-center sm:p-4 font-sans">
       {/* Card Container */}
-      <div className="bg-white rounded-xl shadow-md w-full max-w-md p-6 space-y-8">
+      <div className="bg-white sm:rounded-xl sm:shadow-md w-full sm:max-w-md p-6 space-y-8 min-h-screen sm:min-h-0">
         
         {/* Section 1: Header */}
         <header>
